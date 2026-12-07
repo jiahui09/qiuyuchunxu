@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#1D4ED8" />
+  <rect x="24" y="24" width="464" height="464" rx="92" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="4" />
+  <!-- Open book pages -->
+  <path
+    d="M116 146C116 132.745 126.745 122 140 122H228C243.464 122 256 134.536 256 150V376C256 364.954 247.046 356 236 356H140C126.745 356 116 345.255 116 332V146Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M396 146C396 132.745 385.255 122 372 122H284C268.536 122 256 134.536 256 150V376C256 364.954 264.954 356 276 356H372C385.255 356 396 345.255 396 332V146Z"
+    fill="#EFF6FF"
+  />
+  <!-- Spine shadow -->
+  <path d="M256 148V376" stroke="#BFDBFE" stroke-width="4" stroke-linecap="round" />
+  <!-- Left page English lines + amber highlight -->
+  <rect x="144" y="168" width="84" height="12" rx="6" fill="#1E3A8A" fill-opacity="0.85" />
+  <rect x="144" y="204" width="70" height="12" rx="6" fill="#F59E0B" />
+  <rect x="144" y="240" width="86" height="12" rx="6" fill="#1E3A8A" fill-opacity="0.45" />
+  <rect x="144" y="276" width="64" height="12" rx="6" fill="#1E3A8A" fill-opacity="0.45" />
+  <!-- Right page Translation lines -->
+  <rect x="282" y="168" width="84" height="12" rx="6" fill="#1D4ED8" fill-opacity="0.85" />
+  <rect x="282" y="204" width="76" height="12" rx="6" fill="#3B82F6" fill-opacity="0.55" />
+  <rect x="282" y="240" width="84" height="12" rx="6" fill="#1D4ED8" fill-opacity="0.85" />
+  <rect x="282" y="276" width="58" height="12" rx="6" fill="#3B82F6" fill-opacity="0.55" />
+</svg>

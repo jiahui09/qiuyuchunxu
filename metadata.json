@@ -1,0 +1,6 @@
+{
+  "name": "逐行精译 LineNote — 英语逐句翻译与精读笔记本",
+  "description": "面向英语学习者的逐行翻译、文内划线批注、词典查词与生词卡片回顾工作台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
